@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Circuit Vault: Save and restore single circuits in Logisim" /></p>
+
 # Circuit Vault
 
 **Tool repo:** [https://github.com/couder-04/circuit-vault](https://github.com/couder-04/circuit-vault)
